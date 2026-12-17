@@ -9,7 +9,7 @@ Modular Python standard-library implementation of the **Tree of Thoughts (`ToT`)
 
 ## Problem Statement
 
-Standard left-to-right autoregressive generation (`IO` prompting and single-path greedy `CoT`) commits irrevocably to early tokens. On non-monotonic combinatorial planning tasks—such as hard **Game of 24** arithmetic puzzles requiring intermediate rational fractions (`(1, 5, 5, 5)` via `5 * (5 - 1/5) = 24`, or `(3, 3, 8, 8)` via `8 / (3 - 8/3) = 24`) and **Mini-Crossword** grids where locally plausible clue synonyms induce perpendicular dead-ends—single-path decoding gets trapped because it lacks lookahead evaluation and backtracking.
+Standard left-to-right autoregressive generation (`IO` prompting and single-path greedy `CoT`) commits irrevocably to early tokens. On non-monotonic combinatorial planning tasks—such as hard **Game of 24** arithmetic puzzles requiring intermediate rational fractions ($`(1,5,5,5)`$ via $`5 \times (5 - 1/5) = 24`$, or $`(3,3,8,8)`$ via $`8 \div (3 - 8/3) = 24`$) and **Mini-Crossword** grids where locally plausible clue synonyms induce perpendicular dead-ends—single-path decoding gets trapped because it lacks lookahead evaluation and backtracking.
 
 **Tree of Thoughts (`ToT`)** casts problem solving as deliberate search over a tree of coherent intermediate reasoning units ("thoughts"), combining candidate generation with lookahead state evaluation and systematic breadth-first or depth-first exploration.
 
