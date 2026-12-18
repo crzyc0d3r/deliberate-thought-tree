@@ -1,3 +1,3 @@
 # Zero external runtime dependencies.
 # deliberate-thought-tree runs entirely on the Python 3.10+ standard library
-# (abc, argparse, ast, collections, dataclasses, fractions, json, math, random, re, typing, unittest, urllib).
+# (abc, argparse, ast, collections, copy, dataclasses, fractions, io, json, math, os, pathlib, random, re, statistics, subprocess, sys, time, tracemalloc, typing, unittest, urllib).
